@@ -47,4 +47,4 @@ A hands-on project exploring Retrieval-Augmented Generation (RAG) using locally 
 
 ## Note
 This is a project built for my understanding of RAG concepts through implementation rather than creating on a high-level RAG framework.
-I used an pdf which consists of questions from my course-work.
+I used a pdf which consists of questions from my course-work.
